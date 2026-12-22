@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "id": "invalid-request",
+      "all": [{"field": "valid", "op": "eq", "value": false}],
+      "action": {"type": "reject"}
+    },
+    {
+      "id": "manual-review",
+      "all": [{"field": "amount", "op": "ge", "value": 5000}],
+      "action": {"type": "approval", "queue": "finance"}
+    },
+    {
+      "id": "priority-support",
+      "all": [{"field": "kind", "op": "eq", "value": "support"}, {"field": "urgent", "op": "eq", "value": true}],
+      "action": {"type": "route", "queue": "priority-support"}
+    }
+  ],
+  "default": {"type": "route", "queue": "general-intake"}
+}

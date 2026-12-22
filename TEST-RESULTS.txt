@@ -1,0 +1,25 @@
+Python 3.12.16
+test_cli_invalid_json (test_taskflow.CliTests.test_cli_invalid_json) ... ok
+test_real_cli_lifecycle (test_taskflow.CliTests.test_real_cli_lifecycle) ... ok
+test_duplicate_json_keys (test_taskflow.RuleTests.test_duplicate_json_keys) ... ok
+test_duplicate_rule (test_taskflow.RuleTests.test_duplicate_rule) ... ok
+test_examples_valid (test_taskflow.RuleTests.test_examples_valid) ... ok
+test_exists_includes_null (test_taskflow.RuleTests.test_exists_includes_null) ... ok
+test_fallback (test_taskflow.RuleTests.test_fallback) ... ok
+test_first_match_wins (test_taskflow.RuleTests.test_first_match_wins) ... ok
+test_infinite_values (test_taskflow.RuleTests.test_infinite_values) ... ok
+test_invalid_action (test_taskflow.RuleTests.test_invalid_action) ... ok
+test_invalid_condition (test_taskflow.RuleTests.test_invalid_condition) ... ok
+test_invalid_event_fields (test_taskflow.RuleTests.test_invalid_event_fields) ... ok
+test_missing_does_not_match_ne (test_taskflow.RuleTests.test_missing_does_not_match_ne) ... ok
+test_numeric_comparison_not_boolean (test_taskflow.RuleTests.test_numeric_comparison_not_boolean) ... ok
+test_numeric_order (test_taskflow.RuleTests.test_numeric_order) ... ok
+test_approval_transition_and_persistence (test_taskflow.StoreTests.test_approval_transition_and_persistence) ... ok
+test_direct_route_cannot_be_approved (test_taskflow.StoreTests.test_direct_route_cannot_be_approved) ... ok
+test_idempotency_and_collision (test_taskflow.StoreTests.test_idempotency_and_collision) ... ok
+test_reject_transition (test_taskflow.StoreTests.test_reject_transition) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.649s
+
+OK
